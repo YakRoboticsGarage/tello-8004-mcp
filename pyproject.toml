@@ -1,0 +1,14 @@
+[project]
+name = "tello-agent"
+version = "0.1.0"
+description = "Register a DJI Tello drone as an on-chain AI agent via ERC-8004 and MCP"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "agent0-sdk>=1.5.2",
+    "djitellopy>=2.5.0",
+    "fastmcp>=2.14.5",
+    "pyngrok>=7.5.0",
+    "python-dotenv>=1.2.1",
+    "web3>=7.14.1",
+]
